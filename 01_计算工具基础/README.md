@@ -38,6 +38,12 @@ Slurm 常见命令包括 `sbatch`、`squeue`、`sacct` 和 `scancel`。命令的
 | [MIT Missing Semester](https://missing.csail.mit.edu/) | 英文，课程与视频 | Shell、命令行环境、版本控制相关主题；选择对应年份的基础内容 | Linux 与工具理解的补充 |
 | [Slurm Quick Start User Guide](https://slurm.schedmd.com/quickstart.html) | 英文，官方指南 | 用户命令、批处理脚本、任务状态与资源请求 | Slurm 主资料 |
 
+## 专题笔记与示例
+
+| 资料 | 学习范围与适合对象 | 推荐阅读范围与前置知识 |
+| --- | --- | --- |
+| [SSH 反向隧道与代理共享](笔记/SSH反向隧道与代理共享.md) | 课题相关；需要远程开发的硕士、博士 | 第 1—6 节理解代理链路与排障，第 10 节查配套脚本；需了解 Linux、SSH 和环境变量。官方资料已核对，目标环境的实际连接与自动恢复仍需验证。 |
+
 ## 与 Coding Agent 的关系
 
 Agent 可以帮助编写脚本和提交文件，但学生需要理解文件路径、命令用途、资源请求和日志结果。运行前应知道所用环境；运行后应能区分语法错误、环境问题、资源不足和科学模型问题。
