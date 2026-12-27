@@ -38,6 +38,28 @@ Slurm 常见命令包括 `sbatch`、`squeue`、`sacct` 和 `scancel`。命令的
 | [MIT Missing Semester](https://missing.csail.mit.edu/) | 英文，课程与视频 | Shell、命令行环境、版本控制相关主题；选择对应年份的基础内容 | Linux 与工具理解的补充 |
 | [Slurm Quick Start User Guide](https://slurm.schedmd.com/quickstart.html) | 英文，官方指南 | 用户命令、批处理脚本、任务状态与资源请求 | Slurm 主资料 |
 
+### 中文入门与交互式练习（补充资料）
+
+以下资料适合没有编程基础、需要快速熟悉科研计算工具的同学。Python 两份入门教程任选其一即可，遇到具体语法再查其他资料；已有编程经验的同学无须从头阅读。NumPy、Pandas 和绘图可结合实际数据处理任务按需学习。
+
+| 资料 | 语言与形式 | 推荐阅读范围 | 用法 |
+| --- | --- | --- | --- |
+| [W3School Python 教程](https://www.w3school.com.cn/python/index.asp) | 中文，在线教程与交互示例 | 基本数据类型、条件判断、循环、函数和文件操作 | 零基础入门，可从网页示例开始练习 |
+| [菜鸟教程：Python 3](https://www.runoob.com/python3/python3-tutorial.html) | 中文，在线教程 | 基础语法、数据结构、函数、模块、输入输出、错误处理与虚拟环境 | Python 的另一入门选择；按需查询语法 |
+| [菜鸟教程：NumPy](https://www.runoob.com/numpy/numpy-tutorial.html) | 中文，在线教程 | 数组形状、数据类型、索引与切片、广播、数组运算及基础线性代数 | 已有 Python 基础后学习；用于数值计算和模型数据准备 |
+| [W3School Pandas 教程](https://www.w3school.com.cn/pandas/index.asp) | 中文，在线教程与示例 | Series、DataFrame、CSV 读写、数据选择与缺失值处理 | 按课题需要学习表格与实验数据处理 |
+| [菜鸟教程：Matplotlib](https://www.runoob.com/matplotlib/matplotlib-tutorial.html) | 中文，在线教程 | 折线图、散点图、坐标轴、图例与多子图 | 已有 Python 基础；用于实验与仿真结果可视化 |
+| [菜鸟教程：Linux](https://www.runoob.com/linux/linux-tutorial.html) | 中文，在线教程 | 系统目录、文件操作、权限、远程登录与常用命令 | Linux 零基础入门；不必学习系统管理或服务器部署 |
+| [菜鸟教程：Shell](https://www.runoob.com/linux/linux-shell.html) | 中文，Bash 入门教程 | 变量、参数、条件判断、循环、输入输出重定向 | 学过 Linux 基本命令后阅读；帮助理解批处理脚本 |
+| [菜鸟教程：Git](https://www.runoob.com/git/git-tutorial.html) | 中文，在线教程 | 工作区、暂存区、版本库、提交历史、分支和远程仓库 | 零基础入门；与 Pro Git 中文版配合使用 |
+| [Learn Git Branching](https://learngitbranching.js.org/?locale=zh_CN) | 中文，交互练习 | 基础提交、分支、合并及远程仓库概念 | Git 入门后在模拟仓库中练习，不影响实际科研仓库 |
+| [上海交通大学 Slurm 作业调度系统](https://docs.hpc.sjtu.edu.cn/job/slurm.html) | 中文，高校超算平台手册 | 基本批处理脚本、CPU/GPU 资源、作业提交与状态查询 | Slurm 中文入门与脚本示例；具体配置不可直接照搬 |
+| [中国科学技术大学 Slurm 作业调度系统](https://scc.ustc.edu.cn/zlsc/user_doc/html/slurm/slurm.html) | 中文，高校超算平台手册 | `srun`、`sbatch`、`salloc`、`squeue`、`scancel` 等常用操作及资源请求 | Slurm 命令查询与进阶补充；以本组集群规定为准 |
+
+建议先掌握 Python 基础和 Linux 常用命令，再按实际需求学习数据处理、Git 协作与 Shell 脚本。接触集群时重点理解登录节点和计算节点的区别、任务脚本的资源请求、日志及任务状态。不要在未确认集群规定的情况下直接照搬其他高校的分区、账号、资源配额或软件加载命令。
+
+新增资料入口及上述主题范围核对日期：2026-12-27。未逐一运行所有示例；具体 API、参数和软件版本以相应官方文档及实际环境为准。
+
 ## 与 Coding Agent 的关系
 
 Agent 可以帮助编写脚本和提交文件，但学生需要理解文件路径、命令用途、资源请求和日志结果。运行前应知道所用环境；运行后应能区分语法错误、环境问题、资源不足和科学模型问题。
