@@ -122,6 +122,8 @@ $$
 
 ## 继续查阅
 
+- [Drautz，2019，原子簇展开](https://doi.org/10.1103/PhysRevB.99.014104)及[勘误](https://doi.org/10.1103/PhysRevB.100.249901)，查局域原子环境展开和基函数构造。
+
 - [ACEpotentials.jl 示例](https://acesuit.github.io/ACEpotentials.jl/dev/literate_tutorials/etace_tutorial/)，看模型定义中 `order` 和 `body-order` 的关系。这里借用它解释术语，输入格式和 Pacemaker 不同。
 - [PyACE 文档](https://pacemaker.readthedocs.io/en/feature-docs/pyace.html)，查多元素基组设置中的 `nradmax_by_orders` 和 `lmax_by_orders`。
 - [LAMMPS 的 pair_style pace](https://docs.lammps.org/pair_pace.html)，看势文件和元素如何对应。
