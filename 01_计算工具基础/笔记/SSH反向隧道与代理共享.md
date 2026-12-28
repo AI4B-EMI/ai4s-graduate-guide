@@ -1,6 +1,6 @@
 # 通过 SSH 反向隧道共享本机代理
 
-[返回计算工具基础](../README.md)
+[返回计算工具基础](../README.md) · [先读端口转发与 localhost 的作用范围](Server/03-SSH_端口转发与_localhost_的作用范围.md)
 
 整理与修订：见 Git 提交记录；使用 Coding Agent 辅助整理
 学习范围：课题相关（SSH、环境变量等基础概念可供全员查阅）
